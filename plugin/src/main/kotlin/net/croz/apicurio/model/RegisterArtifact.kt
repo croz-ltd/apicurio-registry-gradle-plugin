@@ -15,7 +15,8 @@ import org.gradle.api.tasks.Optional
  */
 open class RegisterArtifact : Artifact() {
     @get:Input
-    lateinit var name: String
+    @get:Optional
+    var name: String? = null
 
     @get:Input
     lateinit var type: String
